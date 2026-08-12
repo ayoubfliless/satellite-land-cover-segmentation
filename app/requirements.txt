@@ -1,0 +1,6 @@
+# Hugging Face Space (Gradio) — CPU inference only, kept minimal for fast boot.
+gradio>=4.0
+torch>=2.0
+segmentation-models-pytorch>=0.3.3
+numpy
+pillow

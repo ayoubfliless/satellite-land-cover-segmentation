@@ -1,0 +1,30 @@
+{
+  "model": "UNet-efficientnet-b4",
+  "pytorch_ms": 907.3,
+  "onnx_ms": 307.1,
+  "speedup": 2.95,
+  "onnx_mb": 77.7,
+  "mIoU": 0.638,
+  "mean_dice": 0.772,
+  "pixel_acc": 0.788,
+  "per_class_iou": {
+    "Bareland": 0.389,
+    "Rangeland": 0.543,
+    "Developed space": 0.559,
+    "Road": 0.635,
+    "Tree": 0.69,
+    "Water": 0.749,
+    "Agriculture land": 0.761,
+    "Building": 0.781
+  },
+  "per_class_dice": {
+    "Bareland": 0.56,
+    "Rangeland": 0.704,
+    "Developed space": 0.717,
+    "Road": 0.777,
+    "Tree": 0.816,
+    "Water": 0.857,
+    "Agriculture land": 0.864,
+    "Building": 0.877
+  }
+}

@@ -1,0 +1,12 @@
+# Training + evaluation environment (Colab/Kaggle install these on top of their stack).
+torch>=2.0
+torchvision>=0.15
+segmentation-models-pytorch>=0.3.3
+albumentations>=1.3
+numpy
+pillow
+matplotlib
+scikit-learn
+tqdm
+onnx
+onnxruntime
