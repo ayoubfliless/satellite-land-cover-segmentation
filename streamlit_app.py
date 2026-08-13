@@ -184,14 +184,13 @@ else:
     cov = {CLASS_NAMES[i]: float((mask == i).sum()) / total
            for i in range(1, NUM_CLASSES) if (mask == i).sum() / total > 0.001}
 
-    left, right = st.columns([3, 2], gap="large")
-    with left:
-        st.subheader("Class coverage")
-        st.markdown(coverage_html(cov), unsafe_allow_html=True)
-    with right:
-        st.subheader("Side by side")
-        st.image(image, caption="Input", use_container_width=True)
-        st.image(overlay, caption="Prediction", use_container_width=True)
+    st.subheader("Input vs prediction")
+    ci, cp = st.columns(2, gap="large")
+    ci.image(image, caption="Input", use_container_width=True)
+    cp.image(overlay, caption="Prediction", use_container_width=True)
+
+    st.subheader("Class coverage")
+    st.markdown(coverage_html(cov), unsafe_allow_html=True)
 
 st.divider()
 st.caption(f"Model & code → {REPO_URL}  ·  Dataset: OpenEarthMap (Xia et al., WACV 2023)")
